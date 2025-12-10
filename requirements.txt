@@ -1,0 +1,7 @@
+langchain
+langgraph
+openai
+pandas
+numpy
+faiss-cpu    # or chromadb if you prefer
+python-dotenv
